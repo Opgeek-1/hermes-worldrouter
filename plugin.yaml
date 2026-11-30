@@ -1,0 +1,5 @@
+name: worldrouter
+kind: model-provider
+version: 0.1.0
+description: WorldRouter — one OpenAI-compatible API key for GPT, Claude, Gemini, DeepSeek and GLM models
+author: WorldRouter
